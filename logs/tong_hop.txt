@@ -1,0 +1,7 @@
+# Scrip: tong_hop.sh
+# Tác giả: Vũ Lê Huy
+# Ngày tạo: 19/12/2026
+echo "Dang tao bao cao..."
+echo "=== BAO CAO SU CO WEBSITE ===" > logs/tong_hop.txt
+Get-Conten logs/gate.log | Selec-String "status=404" >> logs/tong_hop.txt
+Get-Conten logs/gate.log | Selec-String "status=500" >> logs/tong_hop.txt
